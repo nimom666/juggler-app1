@@ -1,0 +1,1 @@
+GitHub Pages用ファイルです。リポジトリ直下に index.html / manifest.json / sw.js / icon-192.png / icon-512.png の5ファイルを配置してください。GitHub Pagesは main ブランチの /(root) から公開します。
